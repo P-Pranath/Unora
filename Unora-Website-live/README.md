@@ -7,7 +7,7 @@
   <h3 align="center">The next-generation connection platform.</h3>
 
   <p align="center">
-    <a href="https://6965ff08d6fcd9000846efb5--cool-dodol-85ff3c.netlify.app/"><strong>Visit Live Site »</strong></a>
+    <a href="https://unora11.netlify.app/"><strong>Visit Live Site »</strong></a>
     <br />
     <br />
   </p>
